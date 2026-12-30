@@ -50,3 +50,32 @@ and continuously grow as a software engineer.
 ## 🔥 Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=vaibhavjadhav2910&theme=tokyonight)
+
+## 🚀 Featured Projects
+
+### 1. CampusConnect
+Student-Faculty Interaction Platform.
+
+**Tech:** Python, FastAPI, HTML, CSS, JavaScript
+
+### 2. RUDRA X
+Sovereign On-Premise Agentic AI Workbench.
+
+**Tech:** Python, AI, FastAPI, Multimodal AI
+
+### 3. ESP32 Robotics
+Embedded Systems and Robotics Projects.
+
+**Tech:** ESP32, Arduino IDE, C++
+
+### 4. OWEN SOLUTIONS
+Website Development and Digital Solutions.
+
+**Tech:** HTML, CSS, JavaScript
+
+---
+
+## 💡 Developer Philosophy
+
+> Build. Learn. Innovate. Repeat.
+
