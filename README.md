@@ -51,7 +51,7 @@ and continuously grow as a software engineer.
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=vaibhavjadhav2910&theme=tokyonight)
 
-## 🚀 Featured Projects
+## 🚀 Worked on
 
 ### 1. CampusConnect
 Student-Faculty Interaction Platform.
